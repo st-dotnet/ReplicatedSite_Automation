@@ -1,2 +1,4 @@
 /WinkAutomation/obj
 /WinkAutomation/bin
+config.bat
+node_modules
